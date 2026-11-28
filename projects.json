@@ -3,21 +3,18 @@
     "name": "Pong",
     "author": "RetroHub",
     "version": "1.0.0",
-    "folder": "pong",
-    "thumbnail": "null"
+    "folder": "pong"
   },
   {
     "name": "Space Invaders",
     "author": "RetroHub",
     "version": "1.0.0",
-    "folder": "spaceinvaders",
-    "thumbnail": "null"
+    "folder": "spaceinvaders"
   },
   {
     "name": "Tetris",
     "author": "RetroHub",
     "version": "1.0.0",
-    "folder": "tetris",
-    "thumbnail": "null"
+    "folder": "tetris"
   }
 ]
